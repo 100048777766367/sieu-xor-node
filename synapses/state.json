@@ -1,7 +1,7 @@
 {
-    "generation_epoch": 129,
-    "last_timestamp": 1796521806,
-    "quantum_cid": "eca912ae8fd1f045a0f8293a8589fcd9f2d1f749888c721f4940610859439d81205f846b189cacb3314e7b98649f687688e0be04bdeea1dbee982ae20679c8a1",
-    "state_vector_hex": "0xeca9b804",
+    "generation_epoch": 130,
+    "last_timestamp": 1796564895,
+    "quantum_cid": "4c0f002b44e3b10dc479ab164883ab65bca2916a0ce4de646e4abee3b4bbc0e5d7093fff23cdce09babc4a26e17c170efa3ca9753f4ecf65accc07e69e67b5c0",
+    "state_vector_hex": "0x4c0faa81",
     "status": "synchronized"
 }
