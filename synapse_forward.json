@@ -1,7 +1,7 @@
 {
     "contract": "bodhi.contract.v1",
     "identity": "100048777766367/sieu-xor-node",
-    "epoch": 162,
-    "cid": "abd97d9ac7e23bc1b1e5d50c01a562145f61c09380616e8b324b9fa7c8982519fdf2649f6318beaed1eb036ac528e894d52f91c5f933b59ffc13ade8c6c40c25",
+    "epoch": 163,
+    "cid": "9e24d87ad1febee482004f431303a4cee158196b1653f67b7a0a0211e4076fc4e32b9c42bb398eab93b0e0858a44670f05b178fb2f571fbacaca931b0f7c3ada",
     "proof": "XOR_INVARIANT_VALID"
 }
